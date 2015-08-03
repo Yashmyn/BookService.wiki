@@ -4,7 +4,7 @@ The database is seeded for both the Authors and Book classes.
 
 <b>2. What method do you use to add initial data?</b>
 
-The SEED method.
+The Seed method.
 
 <b>3. How do you make sure you don’t add the data twice?</b>
 
