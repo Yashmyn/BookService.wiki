@@ -1,5 +1,5 @@
 <b>1. What are the names of your controller methods?</b>
-<p>___________.</p>
+<p>GetAuthors; GetAuthor; _______.</p>
 
 <b>2. How many tables will your database contain?</b>
 <p>Two tables: one for the Author class and one for the Book class.</p>
