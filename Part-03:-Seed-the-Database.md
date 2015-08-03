@@ -1,6 +1,6 @@
 <b>1. What class handles seeding the database?</b>
 
-The database is seeded for both the Authors and Book classes.
+The Configuration class in Configuration.cs (in Migrations folder) handles seeding of the Authors and Book classes.
 
 <b>2. What method do you use to add initial data?</b>
 
