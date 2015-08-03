@@ -1,6 +1,6 @@
 <b>1. What does Install-Package do?</b>
 
-It adds Knockout files to the Scripts folder.
+In this instance, it added Knockout files to the Scripts folder.
 
 <b>2. What is Knockout.js?</b>
 
