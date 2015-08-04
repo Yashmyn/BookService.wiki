@@ -1,6 +1,6 @@
 <b>1. What attribute makes a one-way data binding?</b>
 
-The data-bind attribute - as in <i>&ltspan data-bind="text: AuthorName"&gt&lt/span&gt.</i>
+The data-bind attribute - as in <i>&lt<&ltspan data-bind="text: AuthorName"&gt&lt/span&gt.</i>
 
 <b>2. What attribute creates a list of elements?</b>
 
