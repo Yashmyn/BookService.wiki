@@ -8,4 +8,4 @@ The foreach attribute - as in: <i>&lt;ul class="list-unstyled" data-bind="foreac
 
 <b>3. What URL does the JavaScript use to load the data from the server? What method is called in your server code?</b>
 
-The URL http://localhost:56462/Home/Index. ____________________________
+The URL /bundles/app. _____
